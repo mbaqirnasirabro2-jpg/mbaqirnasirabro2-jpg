@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mbaqirnasirabro2-jpg&label=Profile%20Views&color=38bdf8&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/mbaqirnasirabro2-jpg?label=Followers&color=22d3ee&style=flat-square" alt="Followers" />
-  <img src="https://img.shields.io/badge/FOCUS-DATA%20SCIENCE%20%26%20ML-38bdf8?style=flat-square&labelColor=0f172a" alt="Focus" />
-  <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-22d3ee?style=flat-square&labelColor=0f172a" alt="Mindset" />
+  <img src="https://komarev.com/ghpvc/?username=mbaqirnasirabro2-jpg&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/mbaqirnasirabro2-jpg?label=FOLLOWERS&color=06b6d4&labelColor=1e293b&style=for-the-badge" alt="Followers" />
+  <img src="https://img.shields.io/badge/FOCUS-DATA%20SCIENCE%20%26%20ML-38bdf8?style=for-the-badge&labelColor=1e293b" alt="Focus" />
+  <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-22d3ee?style=for-the-badge&labelColor=1e293b" alt="Mindset" />
 </p>
 
 <p align="center">
