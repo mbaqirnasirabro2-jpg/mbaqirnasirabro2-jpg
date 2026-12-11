@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 350" width="100%" height="100%">
+  <defs>
+    <style>
+      .sec-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 20px; font-weight: 800; fill: #f8fafc; }
+      .sec-sub { font-family: Consolas, monospace; font-size: 12.5px; font-weight: 700; fill: #22d3ee; }
+      .proj-card { fill: #0d172a; stroke: #38bdf8; stroke-opacity: 0.45; stroke-width: 1.4; }
+      .proj-name { font-family: Consolas, monospace; font-size: 16px; font-weight: 700; fill: #38bdf8; }
+      .proj-desc { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13.5px; fill: #cbd5e1; }
+      .proj-metric { font-family: Consolas, monospace; font-size: 12px; font-weight: 700; fill: #22d3ee; }
+    </style>
+  </defs>
+
+  <rect x="12" y="8" width="1256" height="334" rx="14" fill="#0b1120" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1.5" />
+  <text x="36" y="40" class="sec-sub">// FEATURED REPOSITORIES</text>
+  <text x="36" y="66" class="sec-title">Core Data Science &amp; Analytics Projects</text>
+
+  
+  <rect x="36" y="84" width="592" height="114" rx="10" class="proj-card" />
+  <text x="56" y="114" class="proj-name">01. industrial-load-forecasting-pipeline</text>
+  <text x="56" y="140" class="proj-desc">Leakage-safe time-series forecasting pipeline for industrial electrical demand.</text>
+  <text x="56" y="164" class="proj-desc">Compares baseline vs. ML models with structured temporal validation.</text>
+  <text x="56" y="186" class="proj-metric">OUTCOME: -64.25% MAE  •  Python • Pandas • Scikit-Learn</text>
+
+  
+  <rect x="652" y="84" width="592" height="114" rx="10" class="proj-card" />
+  <text x="672" y="114" class="proj-name">02. solar-pv-generation-forecasting</text>
+  <text x="672" y="140" class="proj-desc">Predictive analytics for solar PV generation &amp; energy planning workflows.</text>
+  <text x="672" y="164" class="proj-desc">Combines domain-aware feature engineering with clean evaluation metrics.</text>
+  <text x="672" y="186" class="proj-metric">FOCUS: Solar &amp; Energy ML  •  Time-Series  •  Evaluation</text>
+
+  
+  <rect x="36" y="214" width="592" height="114" rx="10" class="proj-card" />
+  <text x="56" y="244" class="proj-name">03. web-scraping-data-pipeline</text>
+  <text x="56" y="270" class="proj-desc">Automated web extraction pipeline collecting structured datasets into clean CSVs.</text>
+  <text x="56" y="294" class="proj-desc">Includes parsing, data cleaning, and schema consistency checks.</text>
+  <text x="56" y="316" class="proj-metric">SCALE: 250+ Records  •  Requests • BeautifulSoup4 • ETL</text>
+
+  
+  <rect x="652" y="214" width="592" height="114" rx="10" class="proj-card" />
+  <text x="672" y="244" class="proj-name">04. load-demand-analytics-starter</text>
+  <text x="672" y="270" class="proj-desc">Aggregates hourly load readings (MW) into daily average, peak &amp; min summaries.</text>
+  <text x="672" y="294" class="proj-desc">Prepares clean analytical tables for SQL Server, Power BI, and forecasting.</text>
+  <text x="672" y="316" class="proj-metric">OUTPUT: Daily Load Summary CSV  •  Pandas  •  SQL/BI Ready</text>
+</svg>
