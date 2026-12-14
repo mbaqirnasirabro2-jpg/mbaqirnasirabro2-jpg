@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ds-banner.jpg" alt="Engr. Muhammad Baqir - Data Scientist & Analyst" width="100%" />
+  <img src="./assets/ds-banner.jpg.jpeg" alt="Engr. Muhammad Baqir - Data Scientist & Analyst" width="100%" />
 </p>
 
 <p align="center">
