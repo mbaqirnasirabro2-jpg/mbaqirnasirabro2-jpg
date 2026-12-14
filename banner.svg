@@ -1,0 +1,32 @@
+<svg width="100%" height="190" viewBox="0 0 1200 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0369a1" />
+      <stop offset="50%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="waveLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.15" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="1200" height="190" rx="14" fill="url(#skyGrad)" />
+
+  
+  <path d="M0 125 C 300 175, 450 75, 750 120 C 980 155, 1100 100, 1200 115 L 1200 190 L 0 190 Z" fill="url(#waveLight)" />
+
+  
+  <path d="M0 148 C 250 110, 550 185, 880 135 C 1050 110, 1140 140, 1200 135 L 1200 190 L 0 190 Z" fill="#ffffff" fill-opacity="0.12" />
+
+  
+  <text x="50%" y="44%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="1">
+    Engr. Muhammad Baqir
+  </text>
+
+  
+  <text x="50%" y="67%" dominant-baseline="middle" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0.5">
+    Electrical &amp; Solar Engineer  |  Data &amp; Predictive Maintenance Analytics
+  </text>
+</svg>
