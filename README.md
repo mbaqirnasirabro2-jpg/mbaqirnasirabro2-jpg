@@ -1,6 +1,6 @@
 <!-- Sky Blue Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:38bdf8,100:7dd3fc&height=180&section=header&text=Engr.%20Muhammad%20Baqir&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Electrical%20%26%20Solar%20Engineer%20%7C%20Data%20%26%20Predictive%20Analytics&descAlignY=62&descSize=16" width="100%" />
+  <img src="./banner.svg" alt="Engr. Muhammad Baqir Banner" width="100%" />
 </p>
 
 <!-- Sky Blue Badges -->
@@ -60,5 +60,5 @@ I am an **Electrical & Solar Systems Engineer** and **Technical Instructor** wit
 
 <!-- Sky Blue Wave Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,50:38bdf8,100:0284c7&height=90&section=footer" width="100%" />
+  <img src="./banner.svg" alt="Engr. Muhammad Baqir Banner" width="100%" />
 </p>
