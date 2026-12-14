@@ -1,4 +1,14 @@
 <p align="center">
+  <img src="./assets/ds-banner.jpg" alt="Engr. Muhammad Baqir - Data Scientist & Analyst" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/1._Primary_Focus-Data_Science_%26_ML-0284c7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/2._Core_Strength-Data_Analytics_%26_BI-0ea5e9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/3._Domain_Background-Solar_PV_%7C_Electrical_%7C_Automation-0369a1?style=for-the-badge" />
+</p>
+
+<p align="center">
   <img src="./assets/header.svg" alt="Muhammad Baqir - Data Science & Analytics" width="100%" />
 </p>
 
